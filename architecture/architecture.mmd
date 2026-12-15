@@ -1,0 +1,17 @@
+flowchart LR
+  rep([Service rep<br/>Teams / D365]) -->|Entra ID SSO| cs[Copilot Studio agent<br/>generative orchestration]
+  cs -->|Prompt Shields| safety[Azure AI Content Safety]
+  cs -->|grounded answer| aoai[Azure OpenAI<br/>GPT-4o + embeddings]
+  cs -->|knowledge| search[(Azure AI Search<br/>nw-policies, hybrid + semantic)]
+  policies[[Policy docs<br/>SharePoint]] -->|chunk + embed| search
+  cs -->|read: user identity| dv[(Dataverse<br/>Contact, Order, Case, Refund)]
+  cs -->|write requests| pa[Power Automate<br/>create case / submit change]
+  pa -->|High sensitivity| appr{{Manager approval<br/>Approvals + Teams}}
+  appr -->|approved| dv
+  pa -->|Low sensitivity| dv
+  pa --> audit[(nw_agentaction audit)]
+  cs -->|MCP tools| apim[API Management<br/>JWT + rate limit]
+  apim --> mcp[MCP server<br/>Container Apps, read-only]
+  dv -->|Fabric Link| fabric[(Microsoft Fabric<br/>OneLake + SQL endpoint)]
+  fabric --> mcp
+  fabric --> pbi[Power BI<br/>Direct Lake report]

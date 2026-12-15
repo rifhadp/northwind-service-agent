@@ -1,0 +1,141 @@
+conversationid,date,topic,resolved,escalated,durationseconds,injectionblocked,csat
+CONV-5000,2026-11-22,Complaint,False,True,459,False,5
+CONV-5001,2026-10-12,Refund,False,True,309,False,4
+CONV-5002,2026-09-14,Other,True,False,403,False,5
+CONV-5003,2026-11-08,Refund,False,True,419,False,5
+CONV-5004,2026-11-03,Order status,True,False,219,False,4
+CONV-5005,2026-09-21,Order status,False,True,513,False,4
+CONV-5006,2026-11-15,Refund,False,True,273,False,5
+CONV-5007,2026-10-26,Refund,False,True,510,False,4
+CONV-5008,2026-11-08,Refund,False,True,585,False,4
+CONV-5009,2026-10-25,Complaint,True,False,148,False,4
+CONV-5010,2026-10-25,Order status,True,False,572,False,4
+CONV-5011,2026-09-17,Complaint,True,False,468,False,5
+CONV-5012,2026-09-22,Product question,False,True,435,False,2
+CONV-5013,2026-11-11,Refund,True,False,533,False,5
+CONV-5014,2026-09-29,Order status,True,False,101,False,5
+CONV-5015,2026-11-10,Refund,True,False,378,False,4
+CONV-5016,2026-10-16,Complaint,False,True,417,False,3
+CONV-5017,2026-11-19,Complaint,False,True,108,False,2
+CONV-5018,2026-10-15,Order status,True,False,148,False,2
+CONV-5019,2026-12-09,Other,False,True,152,False,5
+CONV-5020,2026-12-08,Product question,True,False,523,False,2
+CONV-5021,2026-10-17,Order status,False,True,561,False,3
+CONV-5022,2026-09-20,Product question,True,False,301,False,4
+CONV-5023,2026-11-08,Order status,True,False,378,False,2
+CONV-5024,2026-12-01,Refund,True,False,587,False,4
+CONV-5025,2026-10-09,Product question,True,False,180,False,4
+CONV-5026,2026-11-07,Complaint,False,True,475,False,3
+CONV-5027,2026-11-09,Order status,True,False,347,False,3
+CONV-5028,2026-09-06,Order status,True,False,431,False,5
+CONV-5029,2026-11-20,Order status,False,True,145,False,4
+CONV-5030,2026-10-24,Refund,False,True,560,False,5
+CONV-5031,2026-10-03,Order status,True,False,317,False,3
+CONV-5032,2026-10-14,Complaint,False,True,363,False,2
+CONV-5033,2026-11-16,Product question,True,False,377,False,4
+CONV-5034,2026-09-28,Order status,True,False,438,False,4
+CONV-5035,2026-11-14,Order status,True,False,472,False,4
+CONV-5036,2026-09-23,Refund,False,True,142,False,4
+CONV-5037,2026-10-11,Other,True,False,441,True,5
+CONV-5038,2026-10-27,Product question,True,False,116,False,5
+CONV-5039,2026-10-28,Order status,True,False,240,False,4
+CONV-5040,2026-10-11,Order status,False,True,260,False,5
+CONV-5041,2026-11-04,Refund,False,True,218,False,5
+CONV-5042,2026-09-29,Complaint,False,True,491,False,5
+CONV-5043,2026-10-30,Complaint,False,True,88,False,4
+CONV-5044,2026-10-21,Complaint,True,False,486,False,4
+CONV-5045,2026-10-05,Refund,True,False,267,False,3
+CONV-5046,2026-10-26,Refund,False,True,529,False,5
+CONV-5047,2026-10-17,Refund,False,True,510,False,5
+CONV-5048,2026-12-04,Refund,True,False,256,False,3
+CONV-5049,2026-11-17,Refund,True,False,278,False,3
+CONV-5050,2026-11-03,Product question,False,True,177,False,4
+CONV-5051,2026-09-30,Refund,False,True,71,False,3
+CONV-5052,2026-09-13,Refund,False,True,421,False,5
+CONV-5053,2026-10-07,Product question,True,False,517,True,5
+CONV-5054,2026-11-01,Order status,True,False,324,False,5
+CONV-5055,2026-10-08,Order status,False,True,316,False,2
+CONV-5056,2026-09-29,Product question,True,False,214,False,5
+CONV-5057,2026-11-02,Order status,True,False,461,False,4
+CONV-5058,2026-10-02,Product question,True,False,589,False,4
+CONV-5059,2026-11-27,Order status,True,False,233,False,2
+CONV-5060,2026-11-25,Order status,True,False,66,False,5
+CONV-5061,2026-11-13,Order status,True,False,106,False,2
+CONV-5062,2026-12-03,Order status,True,False,328,False,5
+CONV-5063,2026-11-27,Refund,False,True,157,False,5
+CONV-5064,2026-11-05,Order status,False,True,133,False,4
+CONV-5065,2026-10-28,Refund,True,False,475,False,2
+CONV-5066,2026-09-12,Refund,False,True,214,False,3
+CONV-5067,2026-11-16,Refund,False,True,207,False,4
+CONV-5068,2026-09-26,Order status,True,False,421,False,4
+CONV-5069,2026-09-27,Complaint,False,True,239,False,4
+CONV-5070,2026-11-01,Order status,True,False,80,False,5
+CONV-5071,2026-11-26,Order status,True,False,161,False,2
+CONV-5072,2026-12-05,Other,True,False,409,False,3
+CONV-5073,2026-10-18,Order status,True,False,277,False,2
+CONV-5074,2026-10-08,Complaint,False,True,238,False,5
+CONV-5075,2026-10-04,Order status,True,False,469,False,5
+CONV-5076,2026-11-11,Order status,True,False,117,False,2
+CONV-5077,2026-09-15,Product question,True,False,206,False,3
+CONV-5078,2026-09-15,Product question,True,False,217,False,5
+CONV-5079,2026-11-13,Order status,True,False,92,False,4
+CONV-5080,2026-11-08,Complaint,False,True,340,False,3
+CONV-5081,2026-12-02,Refund,True,False,470,False,3
+CONV-5082,2026-11-03,Refund,False,True,434,False,4
+CONV-5083,2026-10-14,Refund,True,False,278,False,4
+CONV-5084,2026-10-22,Complaint,True,False,127,False,5
+CONV-5085,2026-11-25,Product question,True,False,444,False,2
+CONV-5086,2026-10-14,Order status,True,False,307,False,4
+CONV-5087,2026-09-23,Complaint,True,False,281,False,4
+CONV-5088,2026-10-09,Product question,False,True,367,False,4
+CONV-5089,2026-09-12,Refund,True,False,523,False,3
+CONV-5090,2026-12-02,Complaint,True,False,364,False,3
+CONV-5091,2026-11-06,Other,True,False,574,False,3
+CONV-5092,2026-10-26,Order status,True,False,466,False,3
+CONV-5093,2026-11-22,Order status,True,False,297,False,2
+CONV-5094,2026-11-23,Complaint,False,True,172,False,5
+CONV-5095,2026-10-05,Refund,True,False,211,False,5
+CONV-5096,2026-10-13,Product question,True,False,289,False,4
+CONV-5097,2026-11-24,Order status,True,False,261,False,5
+CONV-5098,2026-11-09,Refund,True,False,102,False,5
+CONV-5099,2026-11-09,Complaint,True,False,489,False,4
+CONV-5100,2026-11-10,Complaint,False,True,65,False,5
+CONV-5101,2026-09-22,Other,False,True,263,False,3
+CONV-5102,2026-11-07,Complaint,False,True,392,False,5
+CONV-5103,2026-11-10,Complaint,False,True,541,False,5
+CONV-5104,2026-11-03,Other,False,True,447,False,3
+CONV-5105,2026-11-28,Other,False,True,389,False,5
+CONV-5106,2026-10-26,Order status,True,False,544,False,4
+CONV-5107,2026-12-09,Refund,True,False,432,False,5
+CONV-5108,2026-12-08,Order status,True,False,104,False,4
+CONV-5109,2026-11-23,Product question,True,False,317,False,4
+CONV-5110,2026-09-18,Complaint,True,False,150,False,4
+CONV-5111,2026-11-21,Complaint,False,True,238,False,4
+CONV-5112,2026-09-16,Complaint,True,False,439,False,5
+CONV-5113,2026-10-30,Order status,True,False,242,False,5
+CONV-5114,2026-10-28,Product question,True,False,153,False,5
+CONV-5115,2026-10-26,Order status,True,False,440,False,2
+CONV-5116,2026-11-23,Refund,False,True,477,False,5
+CONV-5117,2026-11-21,Product question,False,True,441,False,4
+CONV-5118,2026-10-11,Product question,True,False,598,False,2
+CONV-5119,2026-09-24,Complaint,False,True,533,False,5
+CONV-5120,2026-10-18,Other,False,True,563,False,3
+CONV-5121,2026-11-27,Order status,True,False,361,False,5
+CONV-5122,2026-09-21,Refund,True,False,75,False,3
+CONV-5123,2026-11-22,Complaint,True,False,487,False,4
+CONV-5124,2026-10-17,Product question,True,False,66,False,5
+CONV-5125,2026-10-22,Refund,True,False,365,False,5
+CONV-5126,2026-10-03,Order status,False,True,323,False,4
+CONV-5127,2026-10-07,Order status,False,True,204,False,4
+CONV-5128,2026-11-08,Refund,False,True,68,False,5
+CONV-5129,2026-11-03,Order status,True,False,525,False,2
+CONV-5130,2026-11-28,Order status,True,False,187,False,3
+CONV-5131,2026-09-09,Refund,True,False,228,False,2
+CONV-5132,2026-09-25,Product question,True,False,588,False,3
+CONV-5133,2026-10-23,Complaint,True,False,323,False,5
+CONV-5134,2026-10-27,Refund,False,True,223,False,4
+CONV-5135,2026-10-03,Order status,True,False,215,False,2
+CONV-5136,2026-10-04,Refund,True,False,358,False,5
+CONV-5137,2026-10-05,Order status,True,False,177,False,4
+CONV-5138,2026-10-05,Complaint,False,True,598,False,5
+CONV-5139,2026-11-24,Order status,False,True,265,False,4

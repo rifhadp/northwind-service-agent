@@ -1,0 +1,61 @@
+# Copilot Studio topic (code view). Recreate in your environment and check node kinds against your version.
+kind: AdaptiveDialog
+modelDescription: Use when a representative wants to request or issue a refund for a customer's order.
+beginDialog:
+  kind: OnRecognizedIntent
+  id: main
+  intent:
+    displayName: Request refund
+    triggerQueries:
+      - refund this order
+      - customer wants their money back
+      - issue a refund
+      - item arrived damaged, refund it
+  actions:
+    - kind: ConditionGroup
+      id: needVerify
+      conditions:
+        - id: notVerified
+          condition: =Global.CustomerVerified <> true
+          actions:
+            - kind: BeginDialog
+              id: goVerify
+              dialog: nw_serviceagent.topic.VerifyCustomer
+    - kind: Question
+      id: askOrder
+      variable: Topic.OrderNumber
+      prompt: Which order number? (ORD-######)
+      entity: StringPrebuiltEntity
+      alwaysPrompt: false
+    - kind: Question
+      id: askReason
+      variable: Topic.Reason
+      prompt: What is the reason?
+      entity:
+        kind: EmbeddedEntity
+        definition:
+          kind: ClosedListEntity
+          items: [{id: Damaged, displayName: Damaged}, {id: WrongItem, displayName: Wrong item},
+                  {id: LateDelivery, displayName: Late delivery}, {id: ChangedMind, displayName: Changed mind}, {id: Other, displayName: Other}]
+    - kind: Question
+      id: askAmount
+      variable: Topic.Amount
+      prompt: Refund amount in USD?
+      entity: MoneyPrebuiltEntity
+    - kind: InvokeFlowAction
+      id: submit
+      flowId: "<NW - Submit change for approval>"
+      input:
+        binding:
+          actionType: ="Refund"
+          orderNumber: =Topic.OrderNumber
+          amount: =Topic.Amount
+          reason: =Topic.Reason
+          conversationId: =System.Conversation.Id
+      output:
+        binding:
+          status: Topic.Status
+          message: Topic.ResultMessage
+    - kind: SendActivity
+      id: tellResult
+      activity: "{Topic.ResultMessage}"

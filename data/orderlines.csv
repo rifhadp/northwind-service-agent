@@ -1,0 +1,474 @@
+ordernumber,sku,productname,quantity,unitprice,finalsale
+ORD-100001,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100002,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100003,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100003,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100003,SKU-1007,Clearance candle,2,7.0,True
+ORD-100004,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100004,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100005,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100005,SKU-1007,Clearance candle,3,7.0,True
+ORD-100005,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100006,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100007,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100007,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100008,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100009,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100009,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100010,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100010,SKU-1007,Clearance candle,3,7.0,True
+ORD-100010,SKU-1007,Clearance candle,1,7.0,True
+ORD-100011,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100011,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100011,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100012,SKU-1007,Clearance candle,3,7.0,True
+ORD-100012,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100013,SKU-1007,Clearance candle,3,7.0,True
+ORD-100014,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100015,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100015,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100015,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100016,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100016,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100016,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100017,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100018,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100019,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100019,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100020,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100020,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100021,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100022,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100022,SKU-1007,Clearance candle,1,7.0,True
+ORD-100023,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100024,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100024,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100024,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100025,SKU-1007,Clearance candle,2,7.0,True
+ORD-100026,SKU-1007,Clearance candle,3,7.0,True
+ORD-100027,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100027,SKU-1007,Clearance candle,1,7.0,True
+ORD-100028,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100028,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100029,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100030,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100030,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100030,SKU-1007,Clearance candle,1,7.0,True
+ORD-100031,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100032,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100032,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100033,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100033,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100034,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100035,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100035,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100036,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100036,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100037,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100037,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100037,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100038,SKU-1007,Clearance candle,3,7.0,True
+ORD-100038,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100038,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100039,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100039,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100039,SKU-1007,Clearance candle,3,7.0,True
+ORD-100040,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100040,SKU-1007,Clearance candle,2,7.0,True
+ORD-100041,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100041,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100042,SKU-1007,Clearance candle,2,7.0,True
+ORD-100043,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100043,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100043,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100044,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100044,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100044,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100045,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100045,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100045,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100046,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100047,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100047,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100048,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100048,SKU-1007,Clearance candle,3,7.0,True
+ORD-100049,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100049,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100050,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100050,SKU-1007,Clearance candle,2,7.0,True
+ORD-100051,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100052,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100052,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100052,SKU-1007,Clearance candle,1,7.0,True
+ORD-100053,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100053,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100054,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100054,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100054,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100055,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100055,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100055,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100056,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100056,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100056,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100057,SKU-1007,Clearance candle,2,7.0,True
+ORD-100057,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100058,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100058,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100059,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100059,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100060,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100060,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100060,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100061,SKU-1007,Clearance candle,2,7.0,True
+ORD-100061,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100061,SKU-1007,Clearance candle,1,7.0,True
+ORD-100062,SKU-1007,Clearance candle,1,7.0,True
+ORD-100063,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100063,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100064,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100064,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100065,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100065,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100066,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100067,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100067,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100067,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100068,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100068,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100068,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100069,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100070,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100071,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100071,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100072,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100073,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100073,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100073,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100074,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100075,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100075,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100076,SKU-1007,Clearance candle,3,7.0,True
+ORD-100076,SKU-1007,Clearance candle,3,7.0,True
+ORD-100076,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100077,SKU-1007,Clearance candle,2,7.0,True
+ORD-100077,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100078,SKU-1007,Clearance candle,2,7.0,True
+ORD-100078,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100079,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100080,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100080,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100081,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100082,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100082,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100082,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100083,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100084,SKU-1007,Clearance candle,2,7.0,True
+ORD-100085,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100086,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100086,SKU-1007,Clearance candle,3,7.0,True
+ORD-100087,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100088,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100088,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100089,SKU-1007,Clearance candle,2,7.0,True
+ORD-100090,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100091,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100091,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100092,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100093,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100094,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100095,SKU-1007,Clearance candle,1,7.0,True
+ORD-100095,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100096,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100096,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100097,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100098,SKU-1007,Clearance candle,1,7.0,True
+ORD-100098,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100098,SKU-1007,Clearance candle,3,7.0,True
+ORD-100099,SKU-1007,Clearance candle,2,7.0,True
+ORD-100099,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100099,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100100,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100101,SKU-1007,Clearance candle,1,7.0,True
+ORD-100101,SKU-1007,Clearance candle,2,7.0,True
+ORD-100102,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100102,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100103,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100103,SKU-1007,Clearance candle,1,7.0,True
+ORD-100103,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100104,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100104,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100105,SKU-1007,Clearance candle,2,7.0,True
+ORD-100105,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100106,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100107,SKU-1007,Clearance candle,2,7.0,True
+ORD-100108,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100109,SKU-1007,Clearance candle,1,7.0,True
+ORD-100109,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100110,SKU-1007,Clearance candle,3,7.0,True
+ORD-100110,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100110,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100111,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100111,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100111,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100112,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100112,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100112,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100113,SKU-1007,Clearance candle,1,7.0,True
+ORD-100114,SKU-1007,Clearance candle,2,7.0,True
+ORD-100114,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100114,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100115,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100116,SKU-1007,Clearance candle,1,7.0,True
+ORD-100117,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100117,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100117,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100118,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100118,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100119,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100119,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100120,SKU-1007,Clearance candle,3,7.0,True
+ORD-100120,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100120,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100121,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100122,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100122,SKU-1007,Clearance candle,3,7.0,True
+ORD-100122,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100123,SKU-1007,Clearance candle,1,7.0,True
+ORD-100123,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100124,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100124,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100124,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100125,SKU-1007,Clearance candle,2,7.0,True
+ORD-100125,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100125,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100126,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100127,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100127,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100127,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100128,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100128,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100129,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100130,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100131,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100132,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100133,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100133,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100133,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100134,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100134,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100135,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100136,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100137,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100137,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100137,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100138,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100138,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100138,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100139,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100140,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100140,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100140,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100141,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100141,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100141,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100142,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100142,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100143,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100143,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100144,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100145,SKU-1007,Clearance candle,3,7.0,True
+ORD-100146,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100146,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100147,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100147,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100147,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100148,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100148,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100148,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100149,SKU-1007,Clearance candle,3,7.0,True
+ORD-100150,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100150,SKU-1007,Clearance candle,3,7.0,True
+ORD-100151,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100151,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100152,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100152,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100152,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100153,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100153,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100154,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100155,SKU-1007,Clearance candle,3,7.0,True
+ORD-100155,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100156,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100156,SKU-1007,Clearance candle,2,7.0,True
+ORD-100156,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100157,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100157,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100157,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100158,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100158,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100158,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100159,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100159,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100159,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100160,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100160,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100161,SKU-1007,Clearance candle,2,7.0,True
+ORD-100162,SKU-1007,Clearance candle,3,7.0,True
+ORD-100162,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100163,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100163,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100163,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100164,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100164,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100165,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100165,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100165,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100166,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100166,SKU-1007,Clearance candle,1,7.0,True
+ORD-100166,SKU-1007,Clearance candle,2,7.0,True
+ORD-100167,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100168,SKU-1007,Clearance candle,2,7.0,True
+ORD-100169,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100169,SKU-1007,Clearance candle,2,7.0,True
+ORD-100169,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100170,SKU-1007,Clearance candle,1,7.0,True
+ORD-100171,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100172,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100172,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100173,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100173,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100173,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100174,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100174,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100174,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100175,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100175,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100175,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100176,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100177,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100178,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100178,SKU-1007,Clearance candle,3,7.0,True
+ORD-100178,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100179,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100180,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100180,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100181,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100182,SKU-1007,Clearance candle,1,7.0,True
+ORD-100182,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100182,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100183,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100183,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100183,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100184,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100184,SKU-1007,Clearance candle,2,7.0,True
+ORD-100184,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100185,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100186,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100186,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100186,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100187,SKU-1007,Clearance candle,1,7.0,True
+ORD-100187,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100188,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100189,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100189,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100189,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100190,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100190,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100191,SKU-1007,Clearance candle,1,7.0,True
+ORD-100192,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100192,SKU-1007,Clearance candle,1,7.0,True
+ORD-100193,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100194,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100194,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100195,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100195,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100196,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100196,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100197,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100197,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100197,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100198,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100198,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100198,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100199,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100200,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100200,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100201,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100201,SKU-1007,Clearance candle,2,7.0,True
+ORD-100201,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100202,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100202,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100202,SKU-1007,Clearance candle,2,7.0,True
+ORD-100203,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100204,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100204,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100205,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100206,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100206,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100206,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100207,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100207,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100208,SKU-1007,Clearance candle,1,7.0,True
+ORD-100209,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100209,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100210,SKU-1007,Clearance candle,2,7.0,True
+ORD-100211,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100211,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100211,SKU-1007,Clearance candle,2,7.0,True
+ORD-100212,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100213,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100213,SKU-1007,Clearance candle,1,7.0,True
+ORD-100214,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100215,SKU-1001,Lavender body mist,2,14.5,False
+ORD-100215,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100216,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100217,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100217,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100218,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100218,SKU-1006,Wall diffuser,2,18.0,False
+ORD-100219,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100219,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100220,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100220,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100221,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100222,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100223,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100224,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100224,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100224,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100225,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100225,SKU-1007,Clearance candle,2,7.0,True
+ORD-100225,SKU-1007,Clearance candle,3,7.0,True
+ORD-100226,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100226,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100227,SKU-1007,Clearance candle,1,7.0,True
+ORD-100227,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100228,SKU-1007,Clearance candle,1,7.0,True
+ORD-100228,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100228,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100229,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100229,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100229,SKU-1006,Wall diffuser,3,18.0,False
+ORD-100230,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100230,SKU-1001,Lavender body mist,3,14.5,False
+ORD-100231,SKU-1002,Cedar candle 3-wick,1,26.0,False
+ORD-100231,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100231,SKU-1004,Holiday gift set,2,48.0,True
+ORD-100232,SKU-1007,Clearance candle,2,7.0,True
+ORD-100233,SKU-1004,Holiday gift set,3,48.0,True
+ORD-100233,SKU-1002,Cedar candle 3-wick,3,26.0,False
+ORD-100233,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100234,SKU-1003,Shea hand cream,3,9.0,False
+ORD-100235,SKU-1004,Holiday gift set,1,48.0,True
+ORD-100235,SKU-1005,Citrus shower gel,1,11.0,False
+ORD-100236,SKU-1005,Citrus shower gel,2,11.0,False
+ORD-100236,SKU-1007,Clearance candle,3,7.0,True
+ORD-100236,SKU-1005,Citrus shower gel,3,11.0,False
+ORD-100237,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100238,SKU-1003,Shea hand cream,1,9.0,False
+ORD-100238,SKU-1006,Wall diffuser,1,18.0,False
+ORD-100238,SKU-1003,Shea hand cream,2,9.0,False
+ORD-100239,SKU-1001,Lavender body mist,1,14.5,False
+ORD-100239,SKU-1002,Cedar candle 3-wick,2,26.0,False
+ORD-100240,SKU-1002,Cedar candle 3-wick,3,26.0,False

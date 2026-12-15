@@ -1,0 +1,30 @@
+tools: ['get_service_kpis', 'get_refund_summary', 'get_top_case_categories', 'get_weekly_case_trend']
+
+get_service_kpis -> {
+  "start_date": "2026-09-01",
+  "end_date": "2026-12-31",
+  "conversations": 140,
+  "self_service_rate_pct": 61.4,
+  "escalation_rate_pct": 38.6,
+  "avg_handle_time_sec": 329,
+  "avg_csat": 3.9,
+  "prompt_injection_blocked": 2
+}
+
+get_refund_summary -> {
+  "refunds": 36,
+  "total_amount": 1422.5,
+  "needed_manager_approval": 4,
+  "by_status": {
+    "Paid": 21,
+    "Approved": 15
+  },
+  "amount_by_reason": {
+    "Damaged": 403.0,
+    "Other": 312.5,
+    "Wrong item": 285.25,
+    "Changed mind": 273.5,
+    "Late delivery": 148.25
+  }
+}
+

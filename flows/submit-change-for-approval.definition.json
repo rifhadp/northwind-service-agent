@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {"$connections": {"type": "Object", "defaultValue": {}}, "$authentication": {"type": "SecureObject", "defaultValue": {}}},
+  "triggers": {
+    "manual": {"type": "Request", "kind": "Skills",
+      "inputs": {"schema": {"type": "object", "required": ["actionType", "targetKey", "conversationId"],
+        "properties": {"actionType": {"type": "string"}, "targetKey": {"type": "string"}, "proposedChange": {"type": "string"},
+          "amount": {"type": "number"}, "reason": {"type": "string"}, "conversationId": {"type": "string"}}}}}
+  },
+  "actions": {
+    "Get_order": {"type": "OpenApiConnection", "runAfter": {},
+      "inputs": {"host": {"connectionName": "shared_commondataserviceforapps", "operationId": "GetItem", "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"},
+        "parameters": {"entityName": "nw_orders", "recordId": "nw_ordernumber='@{triggerBody()?['targetKey']}'", "$expand": "nw_order_nw_orderline($select=nw_finalsale),nw_customer($select=nw_loyaltytier)"}}},
+    "List_prior_refunds": {"type": "OpenApiConnection", "runAfter": {"Get_order": ["Succeeded"]},
+      "inputs": {"host": {"connectionName": "shared_commondataserviceforapps", "operationId": "ListRecords", "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"},
+        "parameters": {"entityName": "nw_refundrequests", "$filter": "_nw_order_value eq @{outputs('Get_order')?['body/nw_orderid']} and nw_status ne 4"}}},
+    "Tier_limit": {"type": "Compose", "runAfter": {"List_prior_refunds": ["Succeeded"]},
+      "inputs": "@if(equals(outputs('Get_order')?['body/nw_customer/nw_loyaltytier@OData.Community.Display.V1.FormattedValue'],'Gold'),150,100)"},
+    "Is_sensitive": {"type": "Compose", "runAfter": {"Tier_limit": ["Succeeded"]},
+      "inputs": "@or(greater(triggerBody()?['amount'],outputs('Tier_limit')), greater(length(outputs('List_prior_refunds')?['body/value']),0), contains(string(outputs('Get_order')?['body/nw_order_nw_orderline']),'\"nw_finalsale\":true'))"},
+    "Over_order_total": {"type": "If", "runAfter": {"Is_sensitive": ["Succeeded"]},
+      "expression": {"and": [{"greater": ["@triggerBody()?['amount']", "@outputs('Get_order')?['body/nw_total']"]}]},
+      "actions": {"Respond_reject": {"type": "Response", "kind": "Skills", "inputs": {"statusCode": 200, "body": {"status": "Rejected", "message": "The refund is more than the order total, so I can't submit it."}}},
+        "Stop_reject": {"type": "Terminate", "runAfter": {"Respond_reject": ["Succeeded"]}, "inputs": {"runStatus": "Succeeded"}}},
+      "else": {"actions": {}}},
+    "Log_proposed_action": {"type": "OpenApiConnection", "runAfter": {"Over_order_total": ["Succeeded"]},
+      "inputs": {"host": {"connectionName": "shared_commondataserviceforapps", "operationId": "CreateRecord", "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"},
+        "parameters": {"entityName": "nw_agentactions", "item/nw_actiontype": 4, "item/nw_targettable": "nw_order", "item/nw_targetid": "@{triggerBody()?['targetKey']}",
+          "item/nw_proposedchange": "@{triggerBody()}", "item/nw_sensitivity": "@if(outputs('Is_sensitive'),2,1)", "item/nw_status": 1, "item/nw_conversationid": "@{triggerBody()?['conversationId']}"}}},
+    "Needs_manager": {"type": "If", "runAfter": {"Log_proposed_action": ["Succeeded"]},
+      "expression": {"and": [{"equals": ["@outputs('Is_sensitive')", true]}]},
+      "actions": {
+        "Respond_pending": {"type": "Response", "kind": "Skills", "inputs": {"statusCode": 200, "body": {"status": "Pending approval", "message": "This refund needs a manager's approval. I've sent it; you'll get a Teams message when it's decided."}}},
+        "Start_and_wait_for_approval": {"type": "OpenApiConnectionWebhook", "runAfter": {"Respond_pending": ["Succeeded"]},
+          "inputs": {"host": {"connectionName": "shared_approvals", "operationId": "StartAndWaitForAnApproval", "apiId": "/providers/Microsoft.PowerApps/apis/shared_approvals"},
+            "parameters": {"approvalType": "Basic", "WebhookApprovalCreationInput/title": "Refund approval: @{triggerBody()?['targetKey']} $@{triggerBody()?['amount']}",
+              "WebhookApprovalCreationInput/assignedTo": "servicemanagers@contoso.example", "WebhookApprovalCreationInput/details": "Reason: @{triggerBody()?['reason']}\nConversation: @{triggerBody()?['conversationId']}\nPolicy: Returns and refunds 5"}},
+          "limit": {"timeout": "P2D"}},
+        "Apply_if_approved": {"type": "If", "runAfter": {"Start_and_wait_for_approval": ["Succeeded", "TimedOut"]},
+          "expression": {"and": [{"equals": ["@body('Start_and_wait_for_approval')?['outcome']", "Approve"]}]},
+          "actions": {"Create_refund_approved": {"type": "OpenApiConnection", "inputs": {"host": {"connectionName": "shared_commondataserviceforapps", "operationId": "CreateRecord", "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"},
+            "parameters": {"entityName": "nw_refundrequests", "item/nw_order@odata.bind": "nw_orders(@{outputs('Get_order')?['body/nw_orderid']})", "item/nw_amount": "@triggerBody()?['amount']", "item/nw_status": 2}}}},
+          "else": {"actions": {"Mark_rejected": {"type": "Compose", "inputs": "Rejected or timed out: notify requester in Teams"}}}}
+      },
+      "else": {"actions": {
+        "Create_refund_auto": {"type": "OpenApiConnection", "inputs": {"host": {"connectionName": "shared_commondataserviceforapps", "operationId": "CreateRecord", "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"},
+          "parameters": {"entityName": "nw_refundrequests", "item/nw_order@odata.bind": "nw_orders(@{outputs('Get_order')?['body/nw_orderid']})", "item/nw_amount": "@triggerBody()?['amount']", "item/nw_status": 2}}},
+        "Respond_done": {"type": "Response", "kind": "Skills", "runAfter": {"Create_refund_auto": ["Succeeded"]}, "inputs": {"statusCode": 200, "body": {"status": "Approved", "message": "Refund approved within your limit."}}}}}}
+  },
+  "outputs": {}
+}
