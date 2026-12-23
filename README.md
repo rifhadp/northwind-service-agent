@@ -6,7 +6,7 @@ An AI assistant that helps service reps handle orders, refunds, complaints and q
 
 | Folder | Deliverable |
 |---|---|
-| architecture/ | Architecture diagram (Mermaid) |
+| architecture/ | Architecture diagram (Mermaid), and multi-agent orchestration design (LangGraph / CrewAI / AutoGen) |
 | agent/ | Agent instructions, tools, topics |
 | dataverse/ | Dataverse schema and security roles |
 | data/ | Synthetic sample data (60 customers, 240 orders, 140 cases) + generator in scripts/ |
