@@ -1,0 +1,14 @@
+# Core
+python-dotenv==1.0.1
+psycopg2-binary==2.9.9
+pgvector==0.3.6
+# LLMs (multi-model)
+openai==1.59.6
+anthropic==0.42.0
+# Orchestration
+langgraph==0.2.74
+langchain-core==0.3.29
+langchain-openai==0.2.14
+langchain-anthropic==0.3.1
+# UI
+streamlit==1.41.1

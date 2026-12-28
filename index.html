@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Northwind Service Agent — multi-model customer-service agent</title>
+<meta name="description" content="A portfolio project: a multi-model (OpenAI GPT-4o + Anthropic Claude) customer-service agent on LangGraph with pgvector retrieval, human-in-the-loop refunds, promptfoo evals, an MCP server, and a Streamlit demo.">
+<style>
+  :root{--bg:#0b0d12;--panel:#12151c;--ink:#e8ecf1;--muted:#9aa4b2;--accent:#6fa8ff;--accent-dim:#2a4a7d;--line:#1f2531;--ok:#4ade80}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:1px solid var(--line);padding-bottom:32px;margin-bottom:32px}
+  h1{font-size:36px;font-weight:700;letter-spacing:-0.5px;margin-bottom:8px}
+  h1 .tag{color:var(--accent)}
+  .sub{color:var(--muted);font-size:17px;margin-bottom:20px;max-width:660px}
+  .cta{display:inline-flex;gap:12px;flex-wrap:wrap}
+  .cta a{display:inline-block;padding:9px 16px;border-radius:6px;font-size:14px;font-weight:500;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--panel);transition:.15s}
+  .cta a.primary{background:var(--accent);color:#0b0d12;border-color:var(--accent)}
+  .cta a:hover{border-color:var(--accent)}
+  h2{font-size:22px;margin:40px 0 12px;font-weight:600;letter-spacing:-0.2px}
+  p,li{color:var(--ink);font-size:15px;margin-bottom:10px}
+  ul{padding-left:20px}
+  .muted{color:var(--muted);font-size:14px}
+  .pill{display:inline-block;background:var(--accent-dim);color:var(--ink);padding:2px 10px;border-radius:20px;font-size:12px;margin:0 6px 6px 0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:16px 0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+  .card h4{font-size:14px;color:var(--accent);margin-bottom:6px;font-weight:600}
+  .card p{font-size:14px;color:var(--muted);margin:0}
+  pre{background:#0f1218;border:1px solid var(--line);border-radius:8px;padding:16px;overflow-x:auto;font-size:13px;line-height:1.45;color:var(--ink);margin:12px 0}
+  code{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:13px}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+  .note{background:var(--panel);border-left:3px solid var(--accent);padding:12px 16px;border-radius:4px;color:var(--muted);font-size:14px;margin:16px 0}
+  footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  footer a{color:var(--accent);text-decoration:none}
+  .diagram{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;font-family:ui-monospace,Menlo,monospace;font-size:12px;white-space:pre;overflow-x:auto;color:var(--muted);line-height:1.4;margin:16px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Northwind Service Agent <span class="tag">v2</span></h1>
+  <p class="sub">A multi-model customer-service agent for a fictional retailer — the techniques a forward-deployed engineer reaches for on day one: direct LLM APIs, vector retrieval, a tool-calling agent, human-in-the-loop controls, and evals.</p>
+  <div class="cta">
+    <a class="primary" href="https://github.com/rifhadp/northwind-service-agent" target="_blank">View on GitHub</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#playbook">FDE playbook</a>
+    <a href="https://www.linkedin.com/in/rifhadp" target="_blank">LinkedIn</a>
+  </div>
+</header>
+
+<div class="note">Portfolio project. Uses the public Northwind sample data — fictional company, synthetic customers and orders. Not a production system.</div>
+
+<h2>What it does</h2>
+<p>A rep or customer asks <em>"Where is order 10253?"</em>, <em>"Something sweet for afternoon tea?"</em>, or <em>"Refund the salmon roe on 10257."</em> The agent calls tools against real order and catalog data, answers with the exact order or product it used, and — for a refund — <strong>proposes</strong> the action and pauses for a human to approve before anything is recorded.</p>
+
+<h2>What makes it more than a chatbot</h2>
+<div class="grid">
+  <div class="card"><h4>Multi-model</h4><p>Switch between OpenAI GPT-4o and Anthropic Claude at request time. Provider-agnostic agent code; compare both on the same question.</p></div>
+  <div class="card"><h4>Grounded retrieval</h4><p>Semantic product search on pgvector; orders and customers queried directly. No invented SKUs or order ids.</p></div>
+  <div class="card"><h4>LangGraph agent</h4><p>An explicit graph routes the conversation. Read tools run immediately; the refund tool pauses for approval.</p></div>
+  <div class="card"><h4>Human-in-the-loop</h4><p>The refund tool is a graph interrupt. Nothing destructive runs until a person approves in the UI.</p></div>
+  <div class="card"><h4>Evaluated</h4><p>A promptfoo suite scores correctness, grounding, scope, HITL respect, and prompt injection — against both models.</p></div>
+  <div class="card"><h4>MCP server</h4><p>The same read tools are exposed over MCP, so any MCP client can use the Northwind tools too.</p></div>
+</div>
+
+<h2 id="architecture">Architecture</h2>
+<div class="diagram">          ┌──────────────────────────┐
+          │       Streamlit UI       │  model toggle · tool trace · HITL approve
+          └────────────┬─────────────┘
+                       │
+          ┌────────────▼─────────────┐        ┌───────────────────────┐
+          │        LangGraph         │◄──────►│     Model Gateway     │
+          │  agent → (approval) →    │        │  OpenAI GPT-4o |      │
+          │  tools → agent → end     │        │  Anthropic Claude     │
+          └───┬───────────────┬──────┘        └───────────────────────┘
+      read    │               │  refund = interrupt → human approval
+      tools   │               │
+   ┌──────────▼───┐   ┌───────▼────────┐
+   │  pgvector    │   │  Postgres      │
+   │  (products,  │   │  orders,       │
+   │  embeddings) │   │  customers     │
+   └──────────────┘   └────────────────┘</div>
+
+<h2>Tech stack</h2>
+<p>
+  <span class="pill">OpenAI GPT-4o</span>
+  <span class="pill">Anthropic Claude</span>
+  <span class="pill">LangGraph</span>
+  <span class="pill">pgvector</span>
+  <span class="pill">Postgres</span>
+  <span class="pill">Streamlit</span>
+  <span class="pill">MCP</span>
+  <span class="pill">promptfoo</span>
+  <span class="pill">Docker Compose</span>
+  <span class="pill">Python</span>
+</p>
+
+<h2>Run it locally</h2>
+<pre><code>git clone https://github.com/rifhadp/northwind-service-agent
+cd northwind-service-agent
+cp .env.example .env         # add OPENAI_API_KEY (required), ANTHROPIC_API_KEY (optional)
+make up                      # Postgres + pgvector via Docker
+pip install -r requirements.txt
+make seed                    # load Northwind, embed the catalog
+make run                     # Streamlit UI at http://localhost:8501</code></pre>
+<p class="muted">Or <code>docker compose up --build</code> to run the whole stack in containers.</p>
+
+<h2>Human-in-the-loop design</h2>
+<table>
+  <tr><th>Tier</th><th>Example</th><th>Behavior</th></tr>
+  <tr><td>Read</td><td>"Where is order 10253?"</td><td>Runs immediately.</td></tr>
+  <tr><td>Semantic</td><td>"Any Japanese ingredients?"</td><td>pgvector search over the catalog.</td></tr>
+  <tr><td>Refund</td><td>"Refund $50 on order 10257"</td><td><strong>Pauses.</strong> A human approves in the UI before it is recorded.</td></tr>
+</table>
+
+<h2 id="playbook">FDE playbook — how I'd ship this for a real customer</h2>
+<p><strong>Week 1 — discovery + spine.</strong> Sit with the support team, map the top ticket types, point the tools at their real systems, stand up retrieval and read tools, demo by day 3.</p>
+<p><strong>Week 2 — actions + trust.</strong> Add write actions behind the approval gate, wire identity and permissions, build the eval set from their real tickets, run it across two models to pick one on cost and quality, and hand over the demo and eval suite.</p>
+
+<h2>Also in this repo</h2>
+<p class="muted">The original Microsoft-stack design (Copilot Studio, Dataverse, Power Automate, Azure AI Search, a Python MCP server, a 45-case eval set, and the multi-agent orchestration design) lives in <code>copilot-studio-design/</code> — the same principles on the enterprise Microsoft stack.</p>
+
+<h2>What I'd build next</h2>
+<ul>
+  <li>Hybrid retrieval (vector + keyword) with retrieval evals (recall@k)</li>
+  <li>Cost and latency per answer, surfaced in the trace and logged</li>
+  <li>OpenTelemetry traces for every tool and model call</li>
+  <li>Managed deploy on Azure Container Apps or Fly.io</li>
+</ul>
+
+<footer>
+  Built by <strong>Rifhad Pirani</strong> — Solutions Architect, 12+ years delivering enterprise software end to end, ~2 years building production LLM agents and RAG systems. Targeting forward-deployed / applied-AI engineering.<br>
+  <a href="https://www.linkedin.com/in/rifhadp" target="_blank">LinkedIn</a> · <a href="https://github.com/rifhadp" target="_blank">GitHub</a> · <a href="mailto:rifhadp@gmail.com">rifhadp@gmail.com</a>
+</footer>
+
+</div>
+</body>
+</html>

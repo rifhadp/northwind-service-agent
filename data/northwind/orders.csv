@@ -1,0 +1,13 @@
+order_id,customer_id,order_date,shipped_date,ship_country,status
+10248,ALFKI,2026-11-04,2026-11-08,Germany,Delivered
+10249,ANATR,2026-11-05,2026-11-10,Mexico,Delivered
+10250,AROUT,2026-11-06,,UK,Placed
+10251,BERGS,2026-11-07,2026-11-12,Sweden,Delivered
+10252,BLONP,2026-11-08,2026-11-11,France,Delivered
+10253,BOTTM,2026-11-09,,Canada,Shipped
+10254,EASTC,2026-11-10,2026-11-15,UK,Delivered
+10255,FRANK,2026-11-11,,Germany,Placed
+10256,GODOS,2026-11-12,2026-11-14,Spain,Delivered
+10257,HANAR,2026-11-13,2026-11-18,Brazil,Returned
+10258,ALFKI,2026-12-01,,Germany,Shipped
+10259,AROUT,2026-12-02,2026-12-05,UK,Delivered
