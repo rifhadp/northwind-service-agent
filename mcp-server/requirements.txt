@@ -1,0 +1,2 @@
+mcp>=2
+# plus the app's own requirements (psycopg2-binary, pgvector, openai, python-dotenv)
