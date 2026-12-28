@@ -1,0 +1,19 @@
+# docker compose -f v2/docker-compose.yml up --build    (run from the repo root)
+# App at http://localhost:8501. The offline model works with no keys.
+services:
+  app:
+    build: {context: .., dockerfile: v2/Dockerfile}
+    ports: ["8501:8501"]
+    env_file: [{path: .env, required: false}]
+    environment:
+      DATABASE_URL: postgresql://northwind:northwind@db:5432/northwind
+    depends_on: [db]
+  db:
+    image: pgvector/pgvector:pg17
+    environment: {POSTGRES_USER: northwind, POSTGRES_PASSWORD: northwind, POSTGRES_DB: northwind}
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+  # To use pgvector retrieval: set NW_RETRIEVAL=pgvector and OPENAI_API_KEY in .env, then
+  #   docker compose -f v2/docker-compose.yml run --rm app python -m northwind.retrieval --index
+volumes:
+  pgdata:
