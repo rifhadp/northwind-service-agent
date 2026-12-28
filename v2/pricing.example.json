@@ -1,0 +1,5 @@
+{
+  "_note": "USD per 1M tokens. Fill in from the providers' current pricing pages before reporting cost; no prices are hard-coded.",
+  "openai:gpt-4o": {"input": 0, "output": 0, "cached_input": 0},
+  "anthropic:claude-sonnet-5-5": {"input": 0, "output": 0, "cached_input": 0}
+}

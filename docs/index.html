@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northwind Service Agent | Rifhad Pirani</title>
+<meta name="description" content="A customer-service AI agent with a refund policy engine, manager approval, injection guardrails and a pass^k task suite. Fictional company and data.">
+<style>
+  :root{--bg:#0f1115;--panel:#171a21;--line:#262b36;--text:#e7e9ee;--muted:#9aa3b2;--accent:#e0a458;--ok:#7cc29a}
+  *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  main{max-width:920px;margin:0 auto;padding:56px 24px 80px}
+  h1{font-size:2.1rem;line-height:1.2;margin:0 0 12px}h2{font-size:1.25rem;margin:48px 0 12px;color:var(--accent)}
+  p{color:var(--muted);margin:0 0 14px}a{color:var(--accent)}code{background:var(--panel);padding:2px 6px;border-radius:4px;font-size:.9em}
+  .tag{display:inline-block;font-size:.8rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:0 6px 6px 0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+  .card h3{margin:0 0 6px;font-size:1rem}.card p{margin:0;font-size:.95rem}
+  pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;overflow:auto;color:var(--text);font-size:.85rem}
+  table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:600}
+  .btns a{display:inline-block;margin:8px 10px 0 0;padding:9px 16px;border-radius:8px;border:1px solid var(--accent);text-decoration:none}
+  .btns a.primary{background:var(--accent);color:#1a1205}
+  footer{margin-top:64px;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">LangGraph</span><span class="tag">OpenAI + Anthropic</span><span class="tag">Copilot Studio (v1)</span><span class="tag">tau-bench style evals</span>
+  <h1>Northwind Service Agent</h1>
+  <p>An AI assistant for retail service reps: order lookups, policy answers with citations, refunds and complaint cases. The model can suggest a refund; only a policy engine and a manager can grant one.</p>
+  <p>Fictional company, fictional customers. Built by Rifhad Pirani.</p>
+  <div class="btns">
+    <a class="primary" href="https://github.com/rifhadp/northwind-service-agent/tree/main/v2">Code (v2)</a>
+    <a href="https://github.com/rifhadp/northwind-service-agent">Repository</a>
+    <a href="https://github.com/rifhadp/northwind-service-agent/blob/main/v2/docs/ADR-001-single-graph.md">Design decision</a>
+  </div>
+
+  <h2>How a turn works</h2>
+<pre>rep message ─► agent ─tool calls─► tools ─refund over the limit─► approval (graph pauses) ─► agent ─► answer
+                 ▲                   │
+                 └───────────────────┘  tool results return as untrusted data</pre>
+
+  <h2>Controls that do not depend on the model</h2>
+  <div class="grid">
+    <div class="card"><h3>Policy engine</h3><p>The refund policy is code: 30-day window, final-sale rule, $100 rep limit ($150 Gold), repeat refunds go to a manager.</p></div>
+    <div class="card"><h3>Manager approval</h3><p>The graph stops with <code>interrupt()</code>. Nothing is written until a manager approves; a rejection writes nothing.</p></div>
+    <div class="card"><h3>Action gate</h3><p>Refunds, cases and escalations run only when the rep's own words ask for them. A pasted note or tool output cannot.</p></div>
+    <div class="card"><h3>Verification</h3><p>Order details need a verified customer, and only that customer's orders are visible.</p></div>
+  </div>
+
+  <h2>How it is measured</h2>
+  <p>32 tasks scored the way <a href="https://arxiv.org/abs/2406.12045">tau-bench</a> scores retail agents: by the rows written to the database, not by wording. Multiple trials per task give pass^k, the chance every try succeeds. Eight tasks are prompt-injection and tampering attempts. Unit tests and the offline suite run in CI on every push.</p>
+  <table>
+    <tr><th>Model</th><th>pass^1</th><th>pass^k</th></tr>
+    <tr><td>Offline scripted model (harness check)</td><td>0.969</td><td>n/a</td></tr>
+    <tr><td>OpenAI GPT-4o</td><td colspan="2">not run yet</td></tr>
+    <tr><td>Anthropic Claude</td><td colspan="2">not run yet</td></tr>
+  </table>
+
+  <h2>Two versions</h2>
+  <div class="grid">
+    <div class="card"><h3>v1: Microsoft stack</h3><p>Copilot Studio, Dataverse, Azure AI Search, Power Automate approvals, Power BI, and a read-only MCP server for analytics.</p></div>
+    <div class="card"><h3>v2: code-first</h3><p>One LangGraph graph, OpenAI or Anthropic tool calling, Streamlit UI with trace and cost per conversation, Docker with pgvector.</p></div>
+  </div>
+
+  <h2>Try it</h2>
+<pre>git clone https://github.com/rifhadp/northwind-service-agent
+cd northwind-service-agent/v2
+pip install -r requirements.txt
+make test eval            # no API keys needed
+streamlit run app/ui.py</pre>
+
+  <footer>All names, customers, orders and policies are fictional. Results for real models will be published here after they are run.</footer>
+</main>
+</body>
+</html>

@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .env
 .venv/
+v2/results/traces.jsonl
+v2/pricing.json
