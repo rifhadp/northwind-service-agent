@@ -88,6 +88,7 @@ Multi-agent orchestration (supervisor + specialists, and why LangGraph over Crew
 | UI | **Streamlit** | A usable chat demo in a day |
 | Protocol | **MCP** | Northwind tools reusable by any MCP client |
 | Evals | **promptfoo** | Side-by-side model scoring with rubric assertions |
+| Speech | **Azure AI Speech** | Call transcription for the call-analytics extension |
 | Deploy | **Docker Compose** | One command for the whole stack |
 
 ---
@@ -102,6 +103,16 @@ Multi-agent orchestration (supervisor + specialists, and why LangGraph over Crew
 | `propose_refund(order_id, amount, reason)` | **approval** | Proposes a refund; the graph pauses for human sign-off |
 
 ---
+
+## Call analytics (Azure AI Speech)
+
+A voice extension in [`speech/`](speech/): a recorded customer **call** is transcribed with **Azure AI Speech**, classified by **call driver** (return / exchange / complaint / inquiry) with sentiment and a one-line summary, and surfaced on a **Call analytics** dashboard page. This is the speech-analytics / call-driver-classification pattern a contact center runs over real calls — see [`speech/README.md`](speech/README.md).
+
+```
+call.wav → Azure AI Speech → transcript → model (GPT-4o / Claude) → {driver, confidence, sentiment, summary} → dashboard
+```
+
+The dashboard reads committed sample output, so it renders without keys; `python -m speech.pipeline` regenerates it from the audio with Azure AI Speech + the model gateway.
 
 ## Status (what's tested)
 
