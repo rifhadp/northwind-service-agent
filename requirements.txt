@@ -12,3 +12,5 @@ langchain-openai==0.2.14
 langchain-anthropic==0.3.1
 # UI
 streamlit==1.41.1
+# Call analytics (speech/) — optional; needed only to run the Azure AI Speech pipeline
+azure-cognitiveservices-speech==1.42.0

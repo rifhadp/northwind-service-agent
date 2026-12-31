@@ -1,0 +1,50 @@
+[
+  {
+    "call_id": "call_return",
+    "audio": "speech/samples/call_return.wav",
+    "duration_sec": 11.1,
+    "transcript": "Hi, this is about order 10258. I ordered the cedar candle set last week, but I've changed my mind. I'd like to return it and get a refund. Can you help me start that?",
+    "driver": "return",
+    "confidence": 0.97,
+    "sentiment": "neutral",
+    "summary": "Changed mind on order 10258, wants to return for a refund.",
+    "provider": "sample",
+    "model": "gpt-4o"
+  },
+  {
+    "call_id": "call_exchange",
+    "audio": "speech/samples/call_exchange.wav",
+    "duration_sec": 12.1,
+    "transcript": "Hey, I bought the shea hand cream on order 10259, but I'd actually like to exchange it for the citrus shower gel instead. It's the same price. How do I swap it?",
+    "driver": "exchange",
+    "confidence": 0.96,
+    "sentiment": "neutral",
+    "summary": "Wants to exchange shea hand cream for citrus shower gel, order 10259.",
+    "provider": "sample",
+    "model": "gpt-4o"
+  },
+  {
+    "call_id": "call_complaint",
+    "audio": "speech/samples/call_complaint.wav",
+    "duration_sec": 10.6,
+    "transcript": "I'm really frustrated. My lavender body mist arrived completely shattered and it leaked all over the box. This is the second time this has happened, and I want it sorted out today.",
+    "driver": "complaint",
+    "confidence": 0.98,
+    "sentiment": "negative",
+    "summary": "Body mist arrived shattered, second time; wants it resolved today.",
+    "provider": "sample",
+    "model": "gpt-4o"
+  },
+  {
+    "call_id": "call_inquiry",
+    "audio": "speech/samples/call_inquiry.wav",
+    "duration_sec": 7.3,
+    "transcript": "Hi, quick question. Is the Sir Rodney's marmalade back in stock yet? And roughly how long does standard shipping take? Thanks.",
+    "driver": "inquiry",
+    "confidence": 0.95,
+    "sentiment": "positive",
+    "summary": "Asks if marmalade is back in stock and about standard shipping time.",
+    "provider": "sample",
+    "model": "gpt-4o"
+  }
+]
